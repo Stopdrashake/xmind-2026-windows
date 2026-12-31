@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Xmind 2026 logo" width="96"></p>
 <h1 align="center">Xmind 2026</h1>
 <p align="center">Mind mapping and brainstorming app for Windows with mind maps, logic charts, timelines, Gantt view, outliner and an AI agent</p>
+<p align="center"><b>Xmind 2026 27.01.05089 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-27.01.05089-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_xmind-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -17,33 +20,34 @@ The 27.01 line adds Xmind Agent, a chat panel that analyses, expands and refines
 
 ## Screenshots
 
-![Xmind mind map with branches about Marie Curie and Isaac Newton laid out on the canvas](screenshots/xmind_mind_map.png)
+![Xmind mind map with branches about Marie Curie and Isaac Newton laid out on the canvas](screenshots/xmind-2026-1.png)
 
-![Xmind editor with map topics in edit mode and the toolbar for styling and arranging nodes](screenshots/xmind_topic_edit.png)
+![Xmind editor with map topics in edit mode and the toolbar for styling and arranging nodes](screenshots/xmind-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cv/download_xmind-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Six map structures:** Mind map, logic chart, tree table, timeline, fishbone and matrix in one document, switchable at any point without redrawing the content.
-
 - **Xmind Agent:** A chat side panel that expands, summarizes and restructures topics; topics and attachments can be referenced as context for a request.
-
 - **Outliner:** A full outline editor for typing long documents, with manual line breaks, drag reordering and the same hierarchy as the visual map.
-
 - **Gantt and task data:** Tasks carry progress, priority, start and due dates, and the Gantt view draws the schedule; duration is calculated automatically from the dates.
-
 - **ZEN and Pitch modes:** ZEN hides the interface for focused editing on one branch, while Pitch turns topics into a slide presentation that can be exported.
-
 - **Link previews and embeds:** Web links render as preview cards and embedded content sits directly on the canvas, so references stay readable inside the map.
-
 - **Watermarks and styling:** Custom text or image watermarks for shared exports, dot grid backgrounds, markers, stickers, callouts, boundaries and a theme editor.
-
 - **Export and import:** Export to PDF, PNG, SVG, Markdown, Word, PowerPoint, OPML and Xmind's own format; import Markdown, OPML, FreeMind and MindManager files.
 
-## How it works
+## What's new in 27.01.05089
+
+- **Six map structures**
+- **Xmind Agent**
+- **Outliner**
+- **Gantt and task data**
+
+## How to install
 
 1. Press the download button on this page and save the Xmind installer for Windows from the landing page.
 2. Run the setup, sign in with a Xmind account for sync and AI features, or choose to work offline with local files.
@@ -107,6 +111,14 @@ Xmind imports OPML, FreeMind and MindManager files alongside Markdown and its ow
 
 </details>
 
+<details>
+<summary>Where can I download Xmind 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Xmind 2026 27.01.05089 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: xmind 2026 free download, xmind 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -114,6 +126,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cv/download_xmind-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
